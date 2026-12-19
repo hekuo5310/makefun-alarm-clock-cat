@@ -2,9 +2,17 @@
 
 [![make.fun · u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
-My entry for the make.fun bounty **Earmuffs Win** (u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3), deadline 2026-12-20 05:55 Asia/Shanghai, $2 pool, 5 places paid.
+My entry for the make.fun bounty **World's Worst Alarm Clock: Wake the Cat**.
 
-> A hopeless alarm clock with trumpet, feather and water bucket fails against an orange cat in earmuffs and an eye mask.
+The picture, with no text anywhere in it: a hopeless brass alarm clock,
+bells drooping, sweating, holding a tiny trumpet in one hand and a feather
+in the other, a bucket of water at its feet. It has tried everything.
+The orange cat, wearing earmuffs and a sleep mask on its pillow, pushes
+the trumpet away with one lazy paw and does not open its eyes.
+Earmuffs win; the alarm clock knows it.
+
+Running `main.ts` (Node 22.18 or newer, standard library only) copies the
+bundled 1024x1024 `entry.png` into the output directory the harness reads.
 
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
